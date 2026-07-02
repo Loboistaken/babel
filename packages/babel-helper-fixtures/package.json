@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@babel/core": "workspace:^",
-    "@types/semver": "^7.3.4"
+    "@types/semver": "^7.7.1"
   },
   "peerDependencies": {
     "@babel/core": "^7.0.0"
